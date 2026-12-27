@@ -1,15 +1,15 @@
 # HawXiYing Pets｜希的桌面動物
 
-我是希！讓水豚、羊駝、穿山甲或倉鼠跟著滑鼠跑，也可以匯入你畫的角色。**免登入，免裝 Muse。**
+我是希！讓水豚、羊駝、穿山甲或倉鼠跟著滑鼠跑，也可以匯入你畫的角色。**使用桌面動物免登入、免裝 Muse。**
 
-## 下載 0.2.0 試用版
+## 下載 0.2.1 試用版
 
 | 點選你的電腦版本 | 適用系統 | 下載後怎麼開 |
 | --- | --- | --- |
-| **[Mac 版（DMG）](https://github.com/hawxiying-commits/hawxiying-pets/releases/download/v0.2.0/HawXiYing-Pets-0.2.0-Mac.dmg)** | macOS 13 以上，Apple 晶片或 Intel | 打開 DMG，將 HawXiYing Pets 拖進「應用程式」，再從那裡開啟。 |
-| **[Windows 版（ZIP）](https://github.com/hawxiying-commits/hawxiying-pets/releases/download/v0.2.0/HawXiYing-Pets-0.2.0-Windows-x64.zip)** | Windows 10 22H2 或 Windows 11，x64 | 對 ZIP 按右鍵，選「解壓縮全部」，再開啟資料夾裡的 `HawXiYing Pets.exe`。 |
+| **[Mac 版（DMG）](https://github.com/hawxiying-commits/hawxiying-pets/releases/download/v0.2.1/HawXiYing-Pets-0.2.1-Mac.dmg)** | macOS 13 以上，Apple 晶片或 Intel | 打開 DMG，將 HawXiYing Pets 拖進「應用程式」，再從那裡開啟。 |
+| **[Windows 版（ZIP）](https://github.com/hawxiying-commits/hawxiying-pets/releases/download/v0.2.1/HawXiYing-Pets-0.2.1-Windows-x64.zip)** | Windows 10 22H2 或 Windows 11，x64 | 對 ZIP 按右鍵，選「解壓縮全部」，再開啟資料夾裡的 `HawXiYing Pets.exe`。 |
 
-> 更新前請先結束舊版。Mac 版尚未經 Apple Developer ID 簽署與公證。Windows 版已做檔案、圖片切格與動作邏輯檢查，尚未簽章或在 Windows 實機測試。若系統阻擋開啟，請保留安全設定，先不要執行。
+> 更新前請先結束舊版。Mac 版僅有本機簽署，尚未經 Apple Developer ID 簽署與公證。Windows 版尚未簽章或在 Windows 實機測試。若系統阻擋開啟，請保留安全設定，先不要執行。
 
 ## 30 秒換一隻動物
 
@@ -19,22 +19,18 @@
 
 動物跟在原本的指標旁，點選位置仍在箭頭尖端或手形的指尖。移快一點，牠就會跑。停 3 秒打盹，停滿 10 秒睡著，再動一下就跳醒。
 
-![Mac 操作畫面，左側挑選動物，右側調整大小和跟隨距離](docs/preview.png)
+## 讓 Muse 畫你的動物
 
-## 用自己的角色
+1. **複製指令**　在 HawXiYing Pets 按「複製 Muse 指令」，到 Muse 對話框貼上。
+2. **換成你喜歡的動物**　只改第一行的動物和外觀，保留後面的格式要求再送出。等 Muse 畫好，儲存整張透明 PNG 原圖，別用截圖。
+3. **匯入並套用**　回到 HawXiYing Pets，按「匯入我的動物」選取整張圖。先預覽，滿意後按「套用到桌面」或「套用新設定」。
 
-準備一張三欄兩排的**透明 PNG**。按「匯入我的動物」選取整張原圖，程式會自動切成六個動作。先在預覽區試試看，滿意再按「套用到桌面」或「套用新設定」。
+已經有三欄兩排的透明 PNG？直接做第 3 步。Windows 換第二張圖時，按鈕會顯示「重新匯入圖片」。
 
-| 動作順序 | 左 | 中 | 右 |
-| --- | --- | --- | --- |
-| 上排 | 慢走 | 快跑 | 坐著打盹 |
-| 下排 | 趴睡 | 跳起 | 舉手 |
+如果尾巴稍微跨格，程式會沿著透明空隙自動切開。先試著匯入，找不到分隔空隙時再請 Muse 重新排圖。
 
-建議整張 1536 × 1024 像素，每格 512 × 512。每格可用邊長 64 至 1024 像素的正方形，四邊至少留一圈全透明像素。每格都要有清楚的角色，圖案至少占格子 1%。檔案上限 16 MiB，限靜態 PNG。
-
-### 想用 Muse 畫一隻？
-
-複製下面這段到 Muse。想換成別的動物，可以直接改第一行的角色描述。拿到圖後，請儲存原始 PNG，截圖會失去透明背景。
+<details>
+<summary>看完整 Muse 指令與六格圖片規格</summary>
 
 ```text
 請畫一隻原創的薄荷綠小恐龍，奶油白肚皮、橘色背鰭、酒紅領巾，絨毛玩偶風。
@@ -45,7 +41,19 @@
 背景要真的透明，無字、無框、無格線、無陰影。請只在這裡給我檔案，不發布。
 ```
 
-**如果尾巴跨格或匯入時顯示碰到邊界**，請在同一個 Muse 對話貼上這段，再下載修正版。
+建議使用 1536 × 1024 像素的靜態透明 PNG，三欄兩排，共六個動作。每格建議 512 × 512 像素，四邊各留 32 像素的全透明空間。檔案上限 16 MiB，每格須為邊長 64 至 1024 像素的正方形，圖案至少占每格 1%。
+
+| 動作順序 | 左 | 中 | 右 |
+| --- | --- | --- | --- |
+| 上排 | 慢走 | 快跑 | 坐著打盹 |
+| 下排 | 趴睡 | 跳起 | 舉手 |
+
+</details>
+
+<details>
+<summary>動物擠在一起，匯入失敗怎麼辦？</summary>
+
+把下方指令貼到剛才的 Muse 對話，下載修正版的整張透明 PNG，再試一次第 3 步。
 
 ```text
 請用你剛生成的六格 PNG 重新排版，保留原畫和動作順序，不重畫。
@@ -53,6 +61,10 @@
 把每隻置中放回各自 512 × 512 的格子，排成三欄兩排。每格四邊至少留 32 像素全透明。
 請逐格檢查，確認等分裁切不會切到任何一隻，再給我可下載的 1536 × 1024 透明 PNG。不要發布。
 ```
+
+</details>
+
+![Mac 操作畫面，左側挑選動物，右側調整大小和跟隨距離](docs/preview.png)
 
 ## 暫停、還原與移除
 
@@ -66,6 +78,6 @@
 
 移除時，先結束程式，將 Mac App 移到垃圾桶或刪除 Windows 解壓縮後的資料夾。若也想移除自訂圖片，請另外刪除上方的副本。
 
-[查看版本與檔案校驗碼](https://github.com/hawxiying-commits/hawxiying-pets/releases/tag/v0.2.0) · [回報使用問題](https://github.com/hawxiying-commits/hawxiying-pets/issues)
+[查看版本與檔案校驗碼](https://github.com/hawxiying-commits/hawxiying-pets/releases/tag/v0.2.1) · [回報使用問題](https://github.com/hawxiying-commits/hawxiying-pets/issues)
 
 GitHub 自動產生的「Source code」壓縮檔只包含說明與圖片。要使用程式，請點本頁上方的 Mac 或 Windows 下載連結。
