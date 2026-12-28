@@ -11,7 +11,11 @@
 | **[Mac 版（DMG）](https://github.com/hawxiying-commits/hawxiying-pets/releases/download/v0.2.3/HawXiYing-Pets-0.2.3-Mac.dmg)** | macOS 13 以上，Apple 晶片或 Intel | 打開 DMG，將 HawXiYing Pets 拖進「應用程式」，再從那裡開啟。 |
 | **[Windows 版（ZIP）](https://github.com/hawxiying-commits/hawxiying-pets/releases/download/v0.2.3/HawXiYing-Pets-0.2.3-Windows-x64.zip)** | Windows 10 22H2 或 Windows 11，x64 | 對 ZIP 按右鍵，選「解壓縮全部」，再開啟資料夾裡的 `HawXiYing Pets.exe`。 |
 
-> 更新前請先結束舊版。Mac 版僅有本機簽署，尚未經 Apple Developer ID 簽署與公證。Windows 版尚未簽章或在 Windows 實機測試。若系統阻擋開啟，請保留安全設定，先不要執行。
+更新前請先結束舊版。
+
+> **Mac 首次開啟提醒**　0.2.3 尚未使用 Apple Developer ID 簽署及公證。從 GitHub 全新下載後，我們實測遇到「Apple 無法驗證」提示。若看到提示，請按「完成」，保留原本的安全設定，先不要繼續。[Apple 說明](https://support.apple.com/zh-tw/102445)
+>
+> **Windows**　目前尚未簽章或在 Windows 實機測試。如果系統阻擋，先不要執行。
 
 **想先玩玩看？** 打開程式，選一隻動物，按「套用到桌面」就好。內建動物不用 Muse。
 
